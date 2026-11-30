@@ -95,7 +95,7 @@ AM_CPPFLAGS=								\
 
 # Each "paragraph" denotes a rank of dependencies.  Libraries without
 # dependencies go in the bottom paragraph; a library which depends on one of
-# those goes in the preceeding paragraph; and so on.
+# those goes in the preceding paragraph; and so on.
 scrypt_LDADD=								\
 	libcperciva_crypto_aes.la					\
 									\
