@@ -74,7 +74,7 @@ struct scryptenc_params {
 
 /* Return codes from scrypt(enc|dec)_(buf|file|prep). */
 #define SCRYPT_OK	0	/* success */
-#define SCRYPT_ELIMIT	1	/* getrlimit or sysctrl(hw.usermem) failed */
+#define SCRYPT_ELIMIT	1	/* getrlimit or sysctl(hw.usermem) failed */
 #define SCRYPT_ECLOCK	2	/* clock_getres or clock_gettime failed */
 #define SCRYPT_EKEY	3	/* error computing derived key */
 #define SCRYPT_ESALT	4	/* could not read salt */
